@@ -14,8 +14,10 @@ Desarrollar un aplicativo móvil para la plataforma Android que permita controla
 ### **Requerimientos Funcionales**
 * Al acceder a la aplicación se podrá abrir la puerta como también cerrarlo, encender y apagar la luz de los diferentes ambientes de una casa y del mismo modo podrá informar sobre algún acontecimiento sospechoso a través de una alarma.
 * El usuario podrá acceder desde cualquier lugar para controlar la alarma, pero para la puerta y la luz solo se podrá acceder del mismo lugar.
-* **Compatibilidad:** La aplicación móvil a desarrollar funcionara en dispositivos que cuenten con la plataforma Android.
-* **Uso:** la aplicación a desarrollar no será libre debido a que la aplicación necesitara de la conexión e implementación con el Arduino para su funcionamiento.
+* **Compatibilidad:
+** La aplicación móvil a desarrollar funcionara en dispositivos que cuenten con la plataforma Android.
+* **Uso:** 
+la aplicación a desarrollar no será libre debido a que la aplicación necesitara de la conexión e implementación con el Arduino para su funcionamiento.
 
 ***
 
