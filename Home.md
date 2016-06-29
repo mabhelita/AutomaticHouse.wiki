@@ -28,7 +28,7 @@ la aplicación a desarrollar no será libre debido a que la aplicación necesita
 ***
 
 
-### **Integrantes**
+### Integrantes
 * _Mabel Vega Quispe_
 * _Sandra Apaza Román_
 * _Jaime Navarro Cruz_ 
