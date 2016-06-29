@@ -17,7 +17,7 @@ Desarrollar un aplicativo móvil para la plataforma Android que permita controla
 * **Compatibilidad:** 
 La aplicación móvil a desarrollar funcionara en dispositivos que cuenten con la plataforma Android.
 * **Uso:** 
-la aplicación a desarrollar no será libre debido a que la aplicación necesitara de la conexión e implementación con el Arduino para su funcionamiento.
+La aplicación a desarrollar no será libre debido a que la aplicación necesitara de la conexión e implementación con el Arduino para su funcionamiento.
 
 ***
 
