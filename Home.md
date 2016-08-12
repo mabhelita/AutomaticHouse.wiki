@@ -1,7 +1,7 @@
 # **CASA DOMÓTICA**
 
 ***
-### **Objetivo general**
+### ***Objetivo general**
 
 Desarrollar un aplicativo móvil para la plataforma Android que permita controlar mediante bluetooth , el abrir y cerrar de la puerta, el encendido de la luz y la alarma de una casa domótica.
 
@@ -17,7 +17,7 @@ Desarrollar un aplicativo móvil para la plataforma Android que permita controla
 * **Compatibilidad:** 
 La aplicación móvil a desarrollar funcionara en dispositivos que cuenten con la plataforma Android.
 * **Uso:** 
-La aplicación a desarrollar no será libre debido a que la aplicación necesitara de la conexión e implementación con el Arduino para su funcionamiento.
+**La aplicación a desarrollar no será libre debido a que la aplicación necesitara de la conexión e implementación con el Arduino para su funcionamiento.**
 
 ***
 
