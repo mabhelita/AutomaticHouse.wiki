@@ -60,9 +60,12 @@ Arduino Uno es una placa electrónica basada en el microcontrolador ATmega328. C
 * EEPROM: 1 KB (ATmega328) 
 * Clock Speed: 16 MHz
 
+![arduino uno](https://github.com/mabhelita/AutomaticHouse/blob/master/fatos%20del%20avance/arduino.png)
+
 ###**1.6.1.2. Arduino Ethernet Shield**
 
 La Arduino Ethernet Shield conecta la placa Arduino a Internet en cuestión de minutos. Sólo tiene que conectar este módulo en la placa Arduino, conectarlo a la red con un RJ45 cable (no incluido) y seguir algunas instrucciones sencillas para empezar a controlar su mundo a través de Internet. Como siempre con Arduino, todos los elementos de la plataforma - hardware, software y documentación son de libre acceso y de fuente abierta. Esto significa que puede aprender exactamente cómo se hace y utilizar su diseño como punto de partida para sus propios circuitos.
+![ethernet shield](https://github.com/mabhelita/AutomaticHouse/blob/master/fatos%20del%20avance/athernet.jpg)
 
 ###**1.6.2. Sensores**
 
@@ -71,8 +74,12 @@ Un sensor es un dispositivo capaz de detectar magnitudes físicas o químicas, l
 ###**1.6.2.1. LM35**
 El LM35 es un sensor de temperatura con una precisión calibrada de 1 ºC. Su rango de medición abarca desde -55 °C hasta 150 °C. La salida es lineal y cada grado Celsius equivale a 10 mV. El LM35 no requiere de circuitos adicionales para calibrarlo externamente. La baja impedancia de salida, su salida lineal y su precisa calibración hace posible que esté integrado sea instalado fácilmente en un circuito de control. Debido a su baja corriente de alimentación se produce un efecto de auto calentamiento muy reducido. Se encuentra en diferentes tipos de encapsulado, el más común es el TO-92, utilizada por transistores de baja potencia.
 
+![lm35](https://github.com/mabhelita/AutomaticHouse/blob/master/fatos%20del%20avance/LM35.jpg)
+
 ###**1.6.2.1. LDR**
 Una fotorresistencia es un componente electrónico cuya resistencia disminuye con el aumento de intensidad de luz incidente. Puede también ser llamado fotorresistor, fotoconductor, célula fotoeléctrica o resistor dependiente de la luz, cuyas siglas, LDR, se originan de su nombre en inglés light-dependent resistor. Su cuerpo está formado por una célula fotorreceptora y dos patillas. En la siguiente imagen se muestra su símbolo eléctrico.
+
+![ldr](https://github.com/mabhelita/AutomaticHouse/blob/master/fatos%20del%20avance/LDR.jpg)
  
 ###**1.6.3. Lenguaje e interfaz de programación**
 ###**1.6.3. JavaScript**
