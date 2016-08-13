@@ -64,14 +64,34 @@ Arduino Uno es una placa electrónica basada en el microcontrolador ATmega328. C
 
 La Arduino Ethernet Shield conecta la placa Arduino a Internet en cuestión de minutos. Sólo tiene que conectar este módulo en la placa Arduino, conectarlo a la red con un RJ45 cable (no incluido) y seguir algunas instrucciones sencillas para empezar a controlar su mundo a través de Internet. Como siempre con Arduino, todos los elementos de la plataforma - hardware, software y documentación son de libre acceso y de fuente abierta. Esto significa que puede aprender exactamente cómo se hace y utilizar su diseño como punto de partida para sus propios circuitos.
 
-##**1.6.2. Sensores**
+###**1.6.2. Sensores**
 
 Un sensor es un dispositivo capaz de detectar magnitudes físicas o químicas, llamadas variables de instrumentación, y transformarlas en variables eléctricas
 
-###**LM35**
+###**1.6.2.1. LM35**
 El LM35 es un sensor de temperatura con una precisión calibrada de 1 ºC. Su rango de medición abarca desde -55 °C hasta 150 °C. La salida es lineal y cada grado Celsius equivale a 10 mV. El LM35 no requiere de circuitos adicionales para calibrarlo externamente. La baja impedancia de salida, su salida lineal y su precisa calibración hace posible que esté integrado sea instalado fácilmente en un circuito de control. Debido a su baja corriente de alimentación se produce un efecto de auto calentamiento muy reducido. Se encuentra en diferentes tipos de encapsulado, el más común es el TO-92, utilizada por transistores de baja potencia.
 
+###**1.6.2.1. LDR**
+Una fotorresistencia es un componente electrónico cuya resistencia disminuye con el aumento de intensidad de luz incidente. Puede también ser llamado fotorresistor, fotoconductor, célula fotoeléctrica o resistor dependiente de la luz, cuyas siglas, LDR, se originan de su nombre en inglés light-dependent resistor. Su cuerpo está formado por una célula fotorreceptora y dos patillas. En la siguiente imagen se muestra su símbolo eléctrico.
+ 
+###**1.6.3. Lenguaje e interfaz de programación**
+###**1.6.3. JavaScript**
+JavaScript (abreviado comúnmente JS) es un lenguaje de programación interpretado, dialecto del estándar ECMAScript. Se define como orientado a objetos, basado en prototipos, imperativo, débilmente tipado y dinámico.
+###**1.6.3.2. Php**
+PHP es un lenguaje de programación de uso general de código del lado del servidor originalmente diseñado para el desarrollo web de contenido dinámico. Fue uno de los primeros lenguajes de programación del lado del servidor que se podían incorporar directamente en el documento HTML en lugar de llamar a un archivo externo que procese los datos. Puede ser usado en la mayoría de los servidores web al igual que en casi todos los sistemas operativos y plataformas sin ningún costo finalmente diseñado para el desarrollo web de contenido dinámico.
+###**1.6.3.3. Intelxdk**
+Intel XDK es una herramienta para desarrollar apps cross-plataform utilizando HTML5. Con XDK, los desarrolladores pueden programar usando tecnologías estándar como HTML5 y desde una misma base de código generar apps para distintas plataformas. Con XDK es posible construir apps para las siguientes plataformas:
 
+Aplicaciones móviles: iOS, Android (nativo, Cordova, Crosswalk), Windows 8 Store, Windows Phone 8, Tizen, y Nook.
+El XDK cuenta con un ambiente de desarrollo que permite emular apps en dispositivos virtuales para darse cuenta de cómo se verá su app en distintos dispositivos (iPhone, Microsoft Surface, Google Nexus, entre otros).
+##**1.6.4. Cloud Computing**
+La computación en la nube hace que sea posible para los usuarios acceder a datos, aplicaciones y servicios en Internet. La nube elimina la necesidad de hardware costoso como discos duros y servidores y les permite a los usuarios trabajar desde cualquier lugar. Más del 90% de las empresas ya están utilizando tecnología en la nube en entornos públicos, privados o híbridos. Beneficios de la computación en la nube incluyen:
+Flexibilidad: escale hacia cualquier dirección rápidamente para satisfacer la demanda de computación
+Accesibilidad: pague solo por lo que usa y minimice los costos de hardware y TI
+Disponibilidad: obtenga acceso 24/7 al sistema en la nube desde cualquier lugar y dispositivo
+Simplicidad: libere a TI de la gestión de servidores y la actualización de software
+###**1.6.4.1.Ubidots**
+Ubidots es un servicio en la nube que te permite almacenar y analizar información de sensores en tiempo real. Podrás crear aplicaciones para el Internet de las Cosas sin necesidad de tener conocimientos en programación web o bases de datos; basta con hacer alguno de nuestros tutoriales y estarás en capacidad de crear proyectos que antes hubieras creído imposibles.
 ***
 ### **Requerimientos Funcionales**
 * Al acceder a la aplicación se podrá abrir la puerta como también cerrarlo, encender y apagar la luz de los diferentes ambientes de una casa y del mismo modo podrá informar sobre algún acontecimiento sospechoso a través de una alarma.
@@ -81,13 +101,16 @@ La aplicación móvil a desarrollar funcionara en dispositivos que cuenten con l
 * **Uso:** 
 La aplicación a desarrollar no será libre debido a que la aplicación necesitara de la conexión e implementación con el Arduino para su funcionamiento.
 
-
-
 ***
 
 ### **Requerimientos no funcionales:**
 * El dispositivo requiere conexión a Internet para el control de la casa domótica 
 
 ***
+##**1.7. CONCLUSION**
+La realización de este proyecto permitirá mejorar el uso de la energía eléctrica y disminuirá el costo de factura mensual.
+Las herramientas que se escogieron para el proyecto son económicamente asequibles y su arquitectura es fácil de entender.
 
+
+***
 
